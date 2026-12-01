@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T05:45:05.105693+00:00",
+  "generated_at": "2026-12-01T13:46:28.366719+00:00",
   "jgb_30y": {
-    "value": 3.931,
-    "date": "2026/11/27",
-    "date_label": "2026年11月27日",
+    "value": 3.944,
+    "date": "2026/11/30",
+    "date_label": "2026年11月30日",
     "unit": "%",
     "history": [
       {
@@ -363,8 +363,8 @@
         "value": 3.908
       },
       {
-        "date": "2026-11-27",
-        "value": 3.931
+        "date": "2026-11-30",
+        "value": 3.944
       }
     ],
     "source": "Ministry of Finance Japan",
@@ -473,19 +473,19 @@
     "source_url": "https://www.bls.gov/cps/"
   },
   "jgb_30y_bond_usd": {
-    "jgb_yield_pct": 3.931,
-    "jgb_yield_date": "2026/11/27",
-    "usd_jpy": 159.54,
-    "usd_jpy_date": "2026-11-27",
-    "jgb_jpy_price": 95.9873,
-    "modified_duration": 17.6,
-    "convexity": 0.0425,
-    "usd_value_per_10k_face": 60.165,
-    "usd_value_iv_adjusted": 60.1693,
+    "jgb_yield_pct": 3.944,
+    "jgb_yield_date": "2026/11/30",
+    "usd_jpy": 159.64,
+    "usd_jpy_date": "2026-11-30",
+    "jgb_jpy_price": 95.7681,
+    "modified_duration": 17.58,
+    "convexity": 0.0424,
+    "usd_value_per_10k_face": 59.99,
+    "usd_value_iv_adjusted": 59.9944,
     "iv_present_value_adjustment": {
-      "total": 0.0043,
-      "yield_convexity_term": 0.0016,
-      "fx_convexity_term": 0.0019,
+      "total": 0.0044,
+      "yield_convexity_term": 0.0017,
+      "fx_convexity_term": 0.0018,
       "cross_term": 0.0008,
       "note": "IV(MOVE指数・VIX指数)反映後のボラティリティを用いて、価格が利回りに対して凸(コンベックス)であること・USD換算が為替に対して凸であることによる期待値のズレ(イェンセンの不等式)を単純DCF価格に加算した現在価値推定への補正額"
     },
@@ -847,63 +847,63 @@
         "value": 61.2889
       },
       {
-        "date": "2026-11-27",
-        "value": 60.165
+        "date": "2026-11-30",
+        "value": 59.99
       }
     ],
-    "jgb_yield_daily_vol_bp": 3.56,
-    "jgb_yield_daily_vol_bp_realized": 3.424,
-    "jgb_yield_daily_vol_bp_iv_adjusted": 3.798,
-    "usd_jpy_daily_vol_pct": 0.5653,
-    "usd_jpy_daily_vol_pct_realized": 0.505,
-    "usd_jpy_daily_vol_pct_iv_adjusted": 0.5754,
-    "yield_fx_correlation": 0.375,
+    "jgb_yield_daily_vol_bp": 3.679,
+    "jgb_yield_daily_vol_bp_realized": 3.443,
+    "jgb_yield_daily_vol_bp_iv_adjusted": 3.799,
+    "usd_jpy_daily_vol_pct": 0.5499,
+    "usd_jpy_daily_vol_pct_realized": 0.5081,
+    "usd_jpy_daily_vol_pct_iv_adjusted": 0.5424,
+    "yield_fx_correlation": 0.39,
     "iv_regime": {
       "move": {
-        "current": 95.3,
-        "avg_1y": 77.43,
-        "regime_ratio": 1.2308,
-        "date": "2026-11-27",
+        "current": 94.37,
+        "avg_1y": 77.5,
+        "regime_ratio": 1.2177,
+        "date": "2026-11-30",
         "description": "ICE BofA MOVE指数(米国債オプションの30日インプライドボラティリティ)。JGB固有のオプションIVは無料で取得できないため、金利IVレジームの代理指標として使用"
       },
       "vix": {
-        "current": 23.81,
-        "avg_1y": 18.34,
-        "regime_ratio": 1.2982,
-        "date": "2026-11-27",
+        "current": 20.95,
+        "avg_1y": 18.38,
+        "regime_ratio": 1.1397,
+        "date": "2026-12-01",
         "description": "CBOE VIX指数(S&P500オプションの30日インプライドボラティリティ)。USD/JPY固有のオプションIV(CVOL等)は無料で取得できないため、リスクオフ局面で円の変動と連動しやすいVIXを為替IVレジームの代理指標として使用"
       }
     },
     "garch11": {
       "jgb_yield": {
-        "omega": 0.7876314223491764,
+        "omega": 0.7884255853123233,
         "alpha": 0.2027,
         "beta": 0.7379,
         "persistence": 0.9406,
-        "forecast_vol": 3.3361817290251294,
-        "long_run_vol": 3.64052377506824,
-        "log_likelihood": -1310.99,
+        "forecast_vol": 3.5620158063940752,
+        "long_run_vol": 3.64235866931423,
+        "log_likelihood": -1311.291,
         "n_obs": 503
       },
       "usd_jpy": {
-        "omega": 0.00391355309360685,
+        "omega": 0.003917703187313766,
         "alpha": 0.0117,
         "beta": 0.9771,
         "persistence": 0.9888,
-        "forecast_vol": 0.5553120387769589,
-        "long_run_vol": 0.591282926949818,
-        "log_likelihood": -446.134,
+        "forecast_vol": 0.5574589198333166,
+        "long_run_vol": 0.5915963543253133,
+        "log_likelihood": -446.464,
         "n_obs": 503
       },
       "note": "GARCH(1,1)(分散ターゲティング法によるMLE, 格子探索で推定)による翌営業日の予測ボラティリティ。過去60営業日の等ウェイト実測値と異なり、ボラティリティ・クラスタリング(荒れ相場の後は荒れが続きやすい性質)を反映できる。最終的な採用ボラティリティ(jgb_yield_daily_vol_bp等)はIV反映値との幾何平均"
     },
     "statistical_range_90": {
-      "low": 59.1986,
-      "high": 61.1559,
+      "low": 59.0165,
+      "high": 60.9885,
       "note": "IV反映後の現在価値推定(usd_value_iv_adjusted)を中心に、過去60営業日の実測ボラティリティ・MOVE/VIXのIVレジーム比・GARCH(1,1)予測ボラティリティを組み合わせた統計的な変動レンジ(個別の材料の方向感は含まない)"
     },
     "expected_shortfall_95": {
-      "low": 58.4743,
+      "low": 58.2868,
       "note": "下側Expected Shortfall(CVaR, 95%): 起こりうる最悪5%のシナリオに限定した場合の期待値(自由度5のt分布の解析解)。VaR(90%区間の下限)より厳しい、テールリスクを織り込んだ保守的な指標(Basel III/FRTBで採用されている手法)"
     },
     "bond_info": {
